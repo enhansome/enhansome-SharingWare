@@ -87,7 +87,7 @@ No more mobile cracks I'm afraid: https://www.reddit.com/r/revancedapp/comments/
 If you use the web version just use ublock origins and you are done! (good for android phones firefox+ublock)
 ```
 
-[MY ADVICE](https://github.com/hijoput4/TheBubble/blob/main/OTHERS/spoti) ⭐ 212 | 🐛 0 | 📅 2026-12-01
+[MY ADVICE](https://github.com/hijoput4/TheBubble/blob/main/OTHERS/spoti) ⭐ 212 | 🐛 0 | 📅 2026-12-02
 
 ### 2- Youtube + ad blocker + sponsorblock (android & PC)
 
@@ -116,7 +116,7 @@ Use: https://fitgirl-repacks.site/     -mostly indie, girly and dumb games. Expe
 
 [WHY ARE GAMES SO BAD LATELY, DAD? -LONG STORY MY BOY...](https://github.com/hijoput4/SharingWare/blob/main/OTHERS/AI-CHAT.md)
 
-[READ MORE ABOUT FITGIRL'S REPACKS](https://github.com/hijoput4/TheBubble/blob/main/OTHERS/fitgirl) ⭐ 212 | 🐛 0 | 📅 2026-12-01
+[READ MORE ABOUT FITGIRL'S REPACKS](https://github.com/hijoput4/TheBubble/blob/main/OTHERS/fitgirl) ⭐ 212 | 🐛 0 | 📅 2026-12-02
 
 ### 4- Need to unlock DLCs on legit games or download Steam clean releases for manual cracking.
 
@@ -129,7 +129,7 @@ Use: https://github.com/KaladinDMP/ARMGDDN-Autocracker-OG-GSE to "manually apply
 OR use: https://github.com/SteamAutoCracks/Steam-auto-crack 
 ```
 
-[READ MORE](https://github.com/hijoput4/TheBubble/blob/main/OTHERS/csrinru) ⭐ 212 | 🐛 0 | 📅 2026-12-01
+[READ MORE](https://github.com/hijoput4/TheBubble/blob/main/OTHERS/csrinru) ⭐ 212 | 🐛 0 | 📅 2026-12-02
 
 ### 5- I need console game ROMS
 
@@ -156,7 +156,7 @@ Use: https://github.com/Atmosphere-NX/Atmosphere  - Open source 'Ntendo' OS.
 Use: https://github.com/HamletDuFromage/aio-switch-updater  - Updater app (I think it is outdated by now) Requires the console "liberated".
 ```
 
-[MY ADVICE IF YOU STILL DON'T HAVE A SWITCH](https://github.com/hijoput4/TheBubble/blob/main/OTHERS/switch) ⭐ 212 | 🐛 0 | 📅 2026-12-01
+[MY ADVICE IF YOU STILL DON'T HAVE A SWITCH](https://github.com/hijoput4/TheBubble/blob/main/OTHERS/switch) ⭐ 212 | 🐛 0 | 📅 2026-12-02
 
 ### 7- Need advanced tools for my switch games.
 
@@ -366,7 +366,7 @@ Use: https://forum.torrminatorr.com/viewforum.php?f=19  ⚠️ you will need to 
 ### 33- I want to make some deepfakes of pics and videos, what can I use?
 
 ```
-Use: https://github.com/VisoMasterFusion/VisoMaster-Fusion      Face changer, very accurate in frontal faces.⚠ DO NOT UPLOAD FAKES OF PEOPLE TO INTERNET.
+Use: https://github.com/gortk/VisoMaster-Lite      Face changer, very accurate in frontal faces. This fork is cleaner and seems more well maintained than the original visomaster fusion. ⚠ DO NOT UPLOAD FAKES OF PEOPLE TO INTERNET.
 ```
 
 NOTE: ⚠ For fakers out there, WAN (video generation) will increase your electrical bill by X2 times if you use it regularly.
@@ -406,7 +406,7 @@ Use: https://misterdownloadmanager.com/  Awesome IDM open source clone with vide
 
 ### 👁‍🗨 Minimal setup for privacy caring people to browse internet:
 
-* [Get an app firewall](https://github.com/henrypp/simplewall/releases/download/v.3.8.7/simplewall-3.8.7-setup.exe) ⭐ 9,401 | 🐛 131 | 🌐 C | 📅 2026-11-29. Not a firewall, an "app firewall". It lets you  give permission to individual executables to go to internet. A pop up will appear to ask you. TIP: unless you plan to play on multiplayer, DENY all requests for internet for all games you install, if you have problems you can always allow them easily. You will be scared to see how games are being used to get user data and try to connect even before the user accepts their terms.
+* [Get an app firewall](https://github.com/henrypp/simplewall/releases/download/v.3.8.7/simplewall-3.8.7-setup.exe) ⭐ 9,406 | 🐛 131 | 🌐 C | 📅 2026-11-29. Not a firewall, an "app firewall". It lets you  give permission to individual executables to go to internet. A pop up will appear to ask you. TIP: unless you plan to play on multiplayer, DENY all requests for internet for all games you install, if you have problems you can always allow them easily. You will be scared to see how games are being used to get user data and try to connect even before the user accepts their terms.
 
 * Use [Librewolf](https://librewolf.net/installation/) instead of Firefox. Don't use any other browser except if you use tor browser (but using tor as a main browser will get you 80% internet "broken").
 
@@ -459,4 +459,4 @@ Use: https://misterdownloadmanager.com/  Awesome IDM open source clone with vide
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
